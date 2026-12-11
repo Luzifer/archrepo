@@ -84,10 +84,16 @@ packages:
       - http-parser
   babel-eslint:
     repo: https://aur.archlinux.org/babel-eslint.git
+  bambu-studio:
+    repo: https://aur.archlinux.org/bambu-studio.git
   brother-dcpl8410cdw-cups-bin:
     repo: https://aur.archlinux.org/brother-dcpl8410cdw-cups-bin.git
   brother-dcpl8410cdw-lpr-bin:
     repo: https://aur.archlinux.org/brother-dcpl8410cdw-lpr-bin.git
+  caffeine-ng:
+    repo: https://aur.archlinux.org/caffeine-ng.git
+    dependsOn:
+      - python-ewmh
   cruft:
     repo: https://aur.archlinux.org/cruft.git
   cd-discid:
@@ -146,6 +152,8 @@ packages:
     repo: https://aur.archlinux.org/platformio.git
   python-ajsonrpc:
     repo: https://aur.archlinux.org/python-ajsonrpc.git
+  python-ewmh:
+    repo: https://aur.archlinux.org/python-ewmh.git
   python-json-rpc:
     repo: https://aur.archlinux.org/python-json-rpc.git
   python-pulsectl:
