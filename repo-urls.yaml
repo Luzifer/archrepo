@@ -59,6 +59,8 @@ packages:
     repo: https://git.luzifer.io/luzifer-arch/vault-user-token.git
   vim-go-tools:
     repo: https://git.luzifer.io/luzifer-arch/vim-go-tools.git
+  vscodium-electron-bin:
+    repo: https://git.luzifer.io/luzifer-arch/vscodium-electron-bin.git
 
   getxkblayout:
     repo: https://gist.github.com/dccae45747a1dad41f011a01c75296a3.git
@@ -172,10 +174,6 @@ packages:
     repo: https://aur.archlinux.org/thinkfan.git
   usbtop:
     repo: https://aur.archlinux.org/usbtop.git
-  vscodium-electron-bin:
-    repo: https://aur.archlinux.org/vscodium-electron-bin.git
-  vscodium-electron-bin-marketplace:
-    repo: https://aur.archlinux.org/vscodium-electron-bin-marketplace.git
   wrk:
     repo: https://aur.archlinux.org/wrk.git
   yay:
